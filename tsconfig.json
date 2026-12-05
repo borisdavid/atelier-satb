@@ -1,0 +1,14 @@
+{
+  // Réglages du compilateur TypeScript (tsc).
+  "compilerOptions": {
+    "target": "ES2022",        // version de JavaScript produite (comprise par tous les navigateurs récents)
+    "module": "ES2022",        // garder les import/export tels quels : le navigateur sait les lire
+    "lib": ["ES2022", "DOM"],  // types connus : le langage + les objets de la page (document, etc.)
+    "strict": true,            // toutes les vérifications activées : c'est tout l'intérêt
+    "noUncheckedIndexedAccess": false,
+    "rootDir": "src",          // sources .ts ici...
+    "outDir": "dist",          // ... fichiers .js produits là
+    "sourceMap": true          // permet de déboguer le .ts directement dans le navigateur
+  },
+  "include": ["src"]
+}
